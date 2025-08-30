@@ -38,7 +38,7 @@ Usage
 Developer Information
 ***
 
-This QuickDocs Document Conversion Suite developed by Dushshantha Rajkumar, focusing on providing a powerful, reliable, and easy-to-use toolkit for handling a wide range of document and image conversions.
+QuickDocs Document Conversion Suite developed by Dushshantha Rajkumar, focusing on providing a powerful, reliable, and easy-to-use toolkit for handling a wide range of document and image conversions.
 
 The project is maintained by Ceyntax Technologies, ensuring continuous improvements, feature enhancements, and long-term support for users.
 www.ceyntax.com
