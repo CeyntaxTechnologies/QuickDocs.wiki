@@ -34,3 +34,10 @@ Usage
 2. Select the tool you need (e.g., PDF Merge, Image Converter, etc.)
 3. Add your files
 4. Click Convert – done!
+
+Developer Information
+
+This QuickDocs Document Conversion Suite developed by Dushshantha Rajkumar, focusing on providing a powerful, reliable, and easy-to-use toolkit for handling a wide range of document and image conversions.
+
+The project is maintained by Ceyntax Technologies, ensuring continuous improvements, feature enhancements, and long-term support for users.
+www.ceyntax.com
