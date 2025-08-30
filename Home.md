@@ -36,6 +36,7 @@ Usage
 4. Click Convert – done!
 
 Developer Information
+***
 
 This QuickDocs Document Conversion Suite developed by Dushshantha Rajkumar, focusing on providing a powerful, reliable, and easy-to-use toolkit for handling a wide range of document and image conversions.
 
